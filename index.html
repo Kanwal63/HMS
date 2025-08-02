@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaheen International Hospital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ✅ SIDEBAR -->
+  <div class="sidebar">
+    <h2>🏥 Shaheen Hospital</h2>
+    
+    <label>Name:</label>
+    <input type="text" id="name">
+
+    <label>Email:</label>
+    <input type="email" id="email">
+
+    <label>Contact:</label>
+    <input type="text" id="contact">
+
+    <label>Weight (kg):</label>
+    <input type="text" id="weight">
+
+    <label>Disease:</label>
+    <input type="text" id="disease">
+
+    <label>Medicine:</label>
+    <input type="text" id="medicine">
+
+    <!-- ✅ DISCOUNT FIELD -->
+    <label>Discount (Rs):</label>
+    <input type="number" id="discount">
+
+    <label>Received (Rs):</label>
+    <input type="number" id="received">
+
+    <label>Gender:</label>
+    <div class="gender">
+      <input type="radio" name="gender" value="Male" checked> Male
+      <input type="radio" name="gender" value="Female"> Female
+      <input type="radio" name="gender" value="Other"> Other
+    </div>
+
+    <button onclick="addOrUpdatePatient()">➕ Add / Update Patient</button>
+    <button onclick="clearFields()" class="clear-btn">❌ Clear</button>
+    <button onclick="showTotalFees()" class="total-btn">💵 Today’s Total</button>
+    <button onclick="printSelected()" class="print-btn">🖨 Print</button>
+  </div>
+
+  <!-- ✅ MAIN CONTENT -->
+  <div class="main-content">
+    <header>
+      <h1>Shaheen International Hospital</h1>
+    </header>
+
+    <h2>Patient Records</h2>
+    <table id="patientTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Contact</th>
+          <th>Gender</th>
+          <th>Weight</th>
+          <th>Disease</th>
+          <th>Medicine</th>
+          <th>Discount</th>
+          <th>Received</th>
+          <th>Date</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Patients will be added dynamically -->
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ✅ FOOTER -->
+  <footer>
+    📞 For more details WhatsApp us: <strong>0313-8682068</strong>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
